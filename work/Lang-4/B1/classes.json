@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.apache.commons.lang3.text.translate.LookupTranslatorTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 1
+}

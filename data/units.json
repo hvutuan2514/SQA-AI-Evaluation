@@ -1,0 +1,284 @@
+[
+  {
+    "id": "Cli-35",
+    "project": "Cli",
+    "bug": 35,
+    "fqcn": "org.apache.commons.cli.Options",
+    "simple": "Options",
+    "package": "org.apache.commons.cli",
+    "loc": 285,
+    "src_rel": "src/main/java/org/apache/commons/cli/Options.java",
+    "b1_classes": [
+      "org.apache.commons.cli.OptionsTest"
+    ],
+    "b1_tests": 10,
+    "trigger": [
+      "org.apache.commons.cli.bug.BugCLI252Test::testExactOptionNameMatch"
+    ]
+  },
+  {
+    "id": "Codec-11",
+    "project": "Codec",
+    "bug": 11,
+    "fqcn": "org.apache.commons.codec.net.QuotedPrintableCodec",
+    "simple": "QuotedPrintableCodec",
+    "package": "org.apache.commons.codec.net",
+    "loc": 439,
+    "src_rel": "src/main/java/org/apache/commons/codec/net/QuotedPrintableCodec.java",
+    "b1_classes": [
+      "org.apache.commons.codec.net.QuotedPrintableCodecTest"
+    ],
+    "b1_tests": 16,
+    "trigger": [
+      "org.apache.commons.codec.net.QuotedPrintableCodecTest::testSkipNotEncodedCRLF",
+      "org.apache.commons.codec.net.QuotedPrintableCodecTest::testSoftLineBreakDecode",
+      "org.apache.commons.codec.net.QuotedPrintableCodecTest::testSoftLineBreakEncode",
+      "org.apache.commons.codec.net.QuotedPrintableCodecTest::testUltimateSoftBreak",
+      "org.apache.commons.codec.net.QuotedPrintableCodecTest::testTrailingSpecial"
+    ]
+  },
+  {
+    "id": "Codec-6",
+    "project": "Codec",
+    "bug": 6,
+    "fqcn": "org.apache.commons.codec.binary.Base64InputStream",
+    "simple": "Base64InputStream",
+    "package": "org.apache.commons.codec.binary",
+    "loc": 181,
+    "src_rel": "src/java/org/apache/commons/codec/binary/Base64InputStream.java",
+    "b1_classes": [
+      "org.apache.commons.codec.binary.Base64InputStreamTest"
+    ],
+    "b1_tests": 9,
+    "trigger": [
+      "org.apache.commons.codec.binary.Base64InputStreamTest::testCodec101"
+    ]
+  },
+  {
+    "id": "Codec-15",
+    "project": "Codec",
+    "bug": 15,
+    "fqcn": "org.apache.commons.codec.language.Soundex",
+    "simple": "Soundex",
+    "package": "org.apache.commons.codec.language",
+    "loc": 264,
+    "src_rel": "src/main/java/org/apache/commons/codec/language/Soundex.java",
+    "b1_classes": [
+      "org.apache.commons.codec.language.DaitchMokotoffSoundexTest",
+      "org.apache.commons.codec.language.RefinedSoundexTest",
+      "org.apache.commons.codec.language.SoundexTest"
+    ],
+    "b1_tests": 51,
+    "trigger": [
+      "org.apache.commons.codec.language.SoundexTest::testHWRuleEx1"
+    ]
+  },
+  {
+    "id": "Codec-17",
+    "project": "Codec",
+    "bug": 17,
+    "fqcn": "org.apache.commons.codec.binary.StringUtils",
+    "simple": "StringUtils",
+    "package": "org.apache.commons.codec.binary",
+    "loc": 396,
+    "src_rel": "src/main/java/org/apache/commons/codec/binary/StringUtils.java",
+    "b1_classes": [
+      "org.apache.commons.codec.binary.StringUtilsTest"
+    ],
+    "b1_tests": 17,
+    "trigger": [
+      "org.apache.commons.codec.binary.StringUtilsTest::testNewStringNullInput_CODEC229"
+    ]
+  },
+  {
+    "id": "Codec-10",
+    "project": "Codec",
+    "bug": 10,
+    "fqcn": "org.apache.commons.codec.language.Caverphone",
+    "simple": "Caverphone",
+    "package": "org.apache.commons.codec.language",
+    "loc": 166,
+    "src_rel": "src/java/org/apache/commons/codec/language/Caverphone.java",
+    "b1_classes": [
+      "org.apache.commons.codec.language.CaverphoneTest"
+    ],
+    "b1_tests": 12,
+    "trigger": [
+      "org.apache.commons.codec.language.CaverphoneTest::testEndMb"
+    ]
+  },
+  {
+    "id": "Csv-5",
+    "project": "Csv",
+    "bug": 5,
+    "fqcn": "org.apache.commons.csv.CSVPrinter",
+    "simple": "CSVPrinter",
+    "package": "org.apache.commons.csv",
+    "loc": 391,
+    "src_rel": "src/main/java/org/apache/commons/csv/CSVPrinter.java",
+    "b1_classes": [
+      "org.apache.commons.csv.CSVPrinterTest"
+    ],
+    "b1_tests": 37,
+    "trigger": [
+      "org.apache.commons.csv.CSVFormatTest::testNullRecordSeparatorCsv106"
+    ]
+  },
+  {
+    "id": "Csv-9",
+    "project": "Csv",
+    "bug": 9,
+    "fqcn": "org.apache.commons.csv.CSVRecord",
+    "simple": "CSVRecord",
+    "package": "org.apache.commons.csv",
+    "loc": 203,
+    "src_rel": "src/main/java/org/apache/commons/csv/CSVRecord.java",
+    "b1_classes": [
+      "org.apache.commons.csv.CSVRecordTest"
+    ],
+    "b1_tests": 16,
+    "trigger": [
+      "org.apache.commons.csv.CSVRecordTest::testToMapWithNoHeader"
+    ]
+  },
+  {
+    "id": "Csv-11",
+    "project": "Csv",
+    "bug": 11,
+    "fqcn": "org.apache.commons.csv.CSVParser",
+    "simple": "CSVParser",
+    "package": "org.apache.commons.csv",
+    "loc": 467,
+    "src_rel": "src/main/java/org/apache/commons/csv/CSVParser.java",
+    "b1_classes": [
+      "org.apache.commons.csv.CSVParserTest"
+    ],
+    "b1_tests": 56,
+    "trigger": [
+      "org.apache.commons.csv.CSVParserTest::testHeaderMissingWithNull"
+    ]
+  },
+  {
+    "id": "Csv-1",
+    "project": "Csv",
+    "bug": 1,
+    "fqcn": "org.apache.commons.csv.ExtendedBufferedReader",
+    "simple": "ExtendedBufferedReader",
+    "package": "org.apache.commons.csv",
+    "loc": 138,
+    "src_rel": "src/main/java/org/apache/commons/csv/ExtendedBufferedReader.java",
+    "b1_classes": [
+      "org.apache.commons.csv.ExtendedBufferedReaderTest"
+    ],
+    "b1_tests": 5,
+    "trigger": [
+      "org.apache.commons.csv.CSVParserTest::testGetLineNumberWithCR"
+    ]
+  },
+  {
+    "id": "Csv-3",
+    "project": "Csv",
+    "bug": 3,
+    "fqcn": "org.apache.commons.csv.Lexer",
+    "simple": "Lexer",
+    "package": "org.apache.commons.csv",
+    "loc": 161,
+    "src_rel": "src/main/java/org/apache/commons/csv/Lexer.java",
+    "b1_classes": [
+      "org.apache.commons.csv.CSVLexerTest"
+    ],
+    "b1_tests": 19,
+    "trigger": [
+      "org.apache.commons.csv.CSVLexerTest::testEscapedMySqlNullValue",
+      "org.apache.commons.csv.CSVLexerTest::testEscapedCharacter",
+      "org.apache.commons.csv.CSVParserTest::testBackslashEscaping"
+    ]
+  },
+  {
+    "id": "Jsoup-82",
+    "project": "Jsoup",
+    "bug": 82,
+    "fqcn": "org.jsoup.helper.DataUtil",
+    "simple": "DataUtil",
+    "package": "org.jsoup.helper",
+    "loc": 247,
+    "src_rel": "src/main/java/org/jsoup/helper/DataUtil.java",
+    "b1_classes": [
+      "org.jsoup.helper.DataUtilTest"
+    ],
+    "b1_tests": 15,
+    "trigger": [
+      "org.jsoup.parser.HtmlParserTest::fallbackToUtfIfCantEncode"
+    ]
+  },
+  {
+    "id": "Jsoup-84",
+    "project": "Jsoup",
+    "bug": 84,
+    "fqcn": "org.jsoup.helper.W3CDom",
+    "simple": "W3CDom",
+    "package": "org.jsoup.helper",
+    "loc": 161,
+    "src_rel": "src/main/java/org/jsoup/helper/W3CDom.java",
+    "b1_classes": [
+      "org.jsoup.helper.W3CDomTest"
+    ],
+    "b1_tests": 5,
+    "trigger": [
+      "org.jsoup.helper.W3CDomTest::treatsUndeclaredNamespaceAsLocalName"
+    ]
+  },
+  {
+    "id": "Jsoup-89",
+    "project": "Jsoup",
+    "bug": 89,
+    "fqcn": "org.jsoup.nodes.Attribute",
+    "simple": "Attribute",
+    "package": "org.jsoup.nodes",
+    "loc": 184,
+    "src_rel": "src/main/java/org/jsoup/nodes/Attribute.java",
+    "b1_classes": [
+      "org.jsoup.nodes.AttributeTest",
+      "org.jsoup.nodes.AttributesTest",
+      "org.jsoup.parser.AttributeParseTest"
+    ],
+    "b1_tests": 21,
+    "trigger": [
+      "org.jsoup.nodes.AttributeTest::settersOnOrphanAttribute"
+    ]
+  },
+  {
+    "id": "Jsoup-93",
+    "project": "Jsoup",
+    "bug": 93,
+    "fqcn": "org.jsoup.nodes.FormElement",
+    "simple": "FormElement",
+    "package": "org.jsoup.nodes",
+    "loc": 102,
+    "src_rel": "src/main/java/org/jsoup/nodes/FormElement.java",
+    "b1_classes": [
+      "org.jsoup.nodes.FormElementTest"
+    ],
+    "b1_tests": 10,
+    "trigger": [
+      "org.jsoup.nodes.FormElementTest::createsFormData"
+    ]
+  },
+  {
+    "id": "Jsoup-77",
+    "project": "Jsoup",
+    "bug": 77,
+    "fqcn": "org.jsoup.parser.XmlTreeBuilder",
+    "simple": "XmlTreeBuilder",
+    "package": "org.jsoup.parser",
+    "loc": 127,
+    "src_rel": "src/main/java/org/jsoup/parser/XmlTreeBuilder.java",
+    "b1_classes": [
+      "org.jsoup.parser.XmlTreeBuilderTest"
+    ],
+    "b1_tests": 18,
+    "trigger": [
+      "org.jsoup.parser.XmlTreeBuilderTest::normalizesDiscordantTags"
+    ]
+  }
+]

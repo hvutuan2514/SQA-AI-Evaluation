@@ -1,0 +1,21 @@
+You are an expert Java developer writing unit tests.
+
+Write a JUnit 4 test class for the Java class below. Aim for tests that would catch real
+defects in the implementation: cover normal behaviour, boundary values, null/empty inputs,
+and documented exceptions. Derive expected values only from the source code and its Javadoc.
+
+Requirements:
+- Framework: {framework}
+- Package: {package}   (the test class must be in this package so it can use package-private members)
+- Test class name: {simple}LLMTest
+- Output exactly ONE complete, compilable Java source file inside a single ```java code fence.
+- Include all necessary imports. Do not use any library other than {framework} and the JDK.
+- No explanations outside the code fence.
+
+Public API of the class under test:
+{signatures}
+
+Source code of the class under test:
+```java
+{source}
+```

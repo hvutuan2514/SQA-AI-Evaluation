@@ -1,0 +1,11 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>local</groupId><artifactId>pit-deps</artifactId><version>1</version>
+  <properties><pit.version>1.30.0</pit.version></properties>
+  <dependencies>
+    <dependency>
+      <groupId>org.pitest</groupId><artifactId>pitest-command-line</artifactId>
+      <version>${pit.version}</version>
+    </dependency>
+  </dependencies>
+</project>

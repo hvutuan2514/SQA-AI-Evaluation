@@ -1,0 +1,511 @@
+[
+  {
+    "unit": "Cli-17",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-34",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Cli-18",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-10",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-2",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-21",
+    "kept": false,
+    "reason": "3 modified classes"
+  },
+  {
+    "unit": "Cli-28",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-40",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=15, fail=1)"
+  },
+  {
+    "unit": "Cli-9",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-38",
+    "kept": false,
+    "reason": "class too large (635 LOC)"
+  },
+  {
+    "unit": "Cli-25",
+    "kept": false,
+    "reason": "class too large (855 LOC)"
+  },
+  {
+    "unit": "Cli-5",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-11",
+    "kept": false,
+    "reason": "class too large (863 LOC)"
+  },
+  {
+    "unit": "Cli-30",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Cli-4",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-23",
+    "kept": false,
+    "reason": "class too large (846 LOC)"
+  },
+  {
+    "unit": "Cli-16",
+    "kept": false,
+    "reason": "4 modified classes"
+  },
+  {
+    "unit": "Cli-27",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-14",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-31",
+    "kept": false,
+    "reason": "3 modified classes"
+  },
+  {
+    "unit": "Cli-26",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-20",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-3",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-29",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-32",
+    "kept": false,
+    "reason": "class too large (878 LOC)"
+  },
+  {
+    "unit": "Cli-39",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-12",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-22",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-19",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=0)"
+  },
+  {
+    "unit": "Cli-37",
+    "kept": false,
+    "reason": "class too large (630 LOC)"
+  },
+  {
+    "unit": "Cli-35",
+    "kept": true
+  },
+  {
+    "unit": "Cli-36",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Cli-8",
+    "kept": false,
+    "reason": "class too large (832 LOC)"
+  },
+  {
+    "unit": "Cli-13",
+    "kept": false,
+    "reason": "3 modified classes"
+  },
+  {
+    "unit": "Cli-15",
+    "kept": false,
+    "reason": "B1 does not compile: /app/work/Cli-15/B1/src/org/apache/commons/cli2/commandline/WriteableCommandLineImplTest.java:24: error: cannot access TestCase\npublic class WriteableCommandLineImplTest\n       ^\n  class file for juni"
+  },
+  {
+    "unit": "Cli-7",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-24",
+    "kept": false,
+    "reason": "class too large (855 LOC)"
+  },
+  {
+    "unit": "Cli-1",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Cli-33",
+    "kept": false,
+    "reason": "class too large (908 LOC)"
+  },
+  {
+    "unit": "Codec-8",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Codec-5",
+    "kept": false,
+    "reason": "class too large (993 LOC)"
+  },
+  {
+    "unit": "Codec-11",
+    "kept": true
+  },
+  {
+    "unit": "Codec-16",
+    "kept": false,
+    "reason": "class too large (507 LOC)"
+  },
+  {
+    "unit": "Codec-6",
+    "kept": true
+  },
+  {
+    "unit": "Codec-14",
+    "kept": false,
+    "reason": "6 modified classes"
+  },
+  {
+    "unit": "Codec-12",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Codec-15",
+    "kept": true
+  },
+  {
+    "unit": "Codec-2",
+    "kept": false,
+    "reason": "class too large (832 LOC)"
+  },
+  {
+    "unit": "Codec-1",
+    "kept": false,
+    "reason": "3 modified classes"
+  },
+  {
+    "unit": "Codec-3",
+    "kept": false,
+    "reason": "class too large (1029 LOC)"
+  },
+  {
+    "unit": "Codec-4",
+    "kept": false,
+    "reason": "class too large (979 LOC)"
+  },
+  {
+    "unit": "Codec-17",
+    "kept": true
+  },
+  {
+    "unit": "Codec-9",
+    "kept": false,
+    "reason": "class too large (984 LOC)"
+  },
+  {
+    "unit": "Codec-10",
+    "kept": true
+  },
+  {
+    "unit": "Csv-5",
+    "kept": true
+  },
+  {
+    "unit": "Csv-9",
+    "kept": true
+  },
+  {
+    "unit": "Csv-11",
+    "kept": true
+  },
+  {
+    "unit": "Csv-14",
+    "kept": false,
+    "reason": "class too large (1676 LOC)"
+  },
+  {
+    "unit": "Csv-8",
+    "kept": false,
+    "reason": "class too large (844 LOC)"
+  },
+  {
+    "unit": "Csv-2",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Csv-7",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Csv-10",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Csv-15",
+    "kept": false,
+    "reason": "class too large (1831 LOC)"
+  },
+  {
+    "unit": "Csv-6",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Csv-4",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Csv-12",
+    "kept": false,
+    "reason": "class too large (949 LOC)"
+  },
+  {
+    "unit": "Csv-1",
+    "kept": true
+  },
+  {
+    "unit": "Csv-13",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Csv-3",
+    "kept": true
+  },
+  {
+    "unit": "Jsoup-67",
+    "kept": false,
+    "reason": "class too large (631 LOC)"
+  },
+  {
+    "unit": "Jsoup-87",
+    "kept": false,
+    "reason": "4 modified classes"
+  },
+  {
+    "unit": "Jsoup-82",
+    "kept": true
+  },
+  {
+    "unit": "Jsoup-68",
+    "kept": false,
+    "reason": "class too large (629 LOC)"
+  },
+  {
+    "unit": "Jsoup-55",
+    "kept": false,
+    "reason": "class too large (1702 LOC)"
+  },
+  {
+    "unit": "Jsoup-51",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=1)"
+  },
+  {
+    "unit": "Jsoup-42",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=1)"
+  },
+  {
+    "unit": "Jsoup-52",
+    "kept": false,
+    "reason": "3 modified classes"
+  },
+  {
+    "unit": "Jsoup-60",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Jsoup-71",
+    "kept": false,
+    "reason": "3 modified classes"
+  },
+  {
+    "unit": "Jsoup-37",
+    "kept": false,
+    "reason": "class too large (1024 LOC)"
+  },
+  {
+    "unit": "Jsoup-79",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Jsoup-66",
+    "kept": false,
+    "reason": "class too large (1269 LOC)"
+  },
+  {
+    "unit": "Jsoup-84",
+    "kept": true
+  },
+  {
+    "unit": "Jsoup-5",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=1)"
+  },
+  {
+    "unit": "Jsoup-10",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=2)"
+  },
+  {
+    "unit": "Jsoup-89",
+    "kept": true
+  },
+  {
+    "unit": "Jsoup-13",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=2)"
+  },
+  {
+    "unit": "Jsoup-81",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Jsoup-47",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=1)"
+  },
+  {
+    "unit": "Jsoup-32",
+    "kept": false,
+    "reason": "class too large (1020 LOC)"
+  },
+  {
+    "unit": "Jsoup-48",
+    "kept": false,
+    "reason": "class too large (818 LOC)"
+  },
+  {
+    "unit": "Jsoup-93",
+    "kept": true
+  },
+  {
+    "unit": "Jsoup-92",
+    "kept": false,
+    "reason": "5 modified classes"
+  },
+  {
+    "unit": "Jsoup-28",
+    "kept": false,
+    "reason": "3 modified classes"
+  },
+  {
+    "unit": "Jsoup-83",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Jsoup-39",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Jsoup-56",
+    "kept": false,
+    "reason": "5 modified classes"
+  },
+  {
+    "unit": "Jsoup-19",
+    "kept": false,
+    "reason": "no existing test class targets the unit"
+  },
+  {
+    "unit": "Jsoup-35",
+    "kept": false,
+    "reason": "class too large (1445 LOC)"
+  },
+  {
+    "unit": "Jsoup-65",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Jsoup-27",
+    "kept": false,
+    "reason": "class already used by another unit"
+  },
+  {
+    "unit": "Jsoup-14",
+    "kept": false,
+    "reason": "2 modified classes"
+  },
+  {
+    "unit": "Jsoup-15",
+    "kept": false,
+    "reason": "class too large (1442 LOC)"
+  },
+  {
+    "unit": "Jsoup-18",
+    "kept": false,
+    "reason": "B1 not green on fixed version (pass=0, fail=1)"
+  },
+  {
+    "unit": "Jsoup-77",
+    "kept": true
+  }
+]

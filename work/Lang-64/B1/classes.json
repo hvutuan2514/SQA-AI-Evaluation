@@ -1,0 +1,8 @@
+{
+  "classes": [
+    "org.apache.commons.lang.enums.ValuedEnumTest",
+    "org.apache.commons.lang.oldenum.ValuedEnumTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 29
+}

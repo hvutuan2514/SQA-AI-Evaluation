@@ -1,0 +1,36 @@
+# ---------------- Experiment configuration (single source of truth) ----------------
+seed: 20261204                     # fixed random seed for bug sampling (document it in the paper)
+projects: [Csv, Codec, Jsoup, Cli] # 2-4 Defects4J projects (small classes, fast PIT runs)
+units_per_project: 5               # 3 projects x 5 = 15 paired units
+max_class_loc: 500                 # non-blank lines; keeps class + prompt well inside LLM limits
+b1_scope: name_match               # B1 = existing test classes whose name contains the target class name
+
+llm:
+  model: gemini-3.8-flash   # VERIFY this exact model ID in Google AI Studio before running
+  temperature: null         # null = API default (paper: "default temperature")
+  thinking_level: medium
+  max_output_tokens: 8192
+  k_runs: 2
+  prompt_template: prompts/test_prompt.txt
+
+repair_limit_seconds: 600   # 10-minute manual repair cap per run
+
+measure:
+  jvm_xmx: 2g
+  suite_timeout_s: 300      # per SuiteRunner execution
+  pit_threads: 4
+  pit_timeout_s: 3600
+  pit_mutators: DEFAULTS
+  detected_statuses: [KILLED, TIMED_OUT, MEMORY_ERROR]
+  excluded_statuses: [NON_VIABLE]    # removed from the denominator |M_u|
+
+tools:                      # paths inside the Docker image
+  suite_runner_dir: /opt/sqa/suite_runner
+  jacoco_agent: /opt/jacoco/jacocoagent.jar
+  jacoco_cli: /opt/jacoco/jacococli.jar
+  pit_lib: /opt/pit/lib
+
+javac_flags: ["-nowarn", "-encoding", "UTF-8", "--release", "8"]
+stats:
+  alpha: 0.05
+  bootstrap_resamples: 10000

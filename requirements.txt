@@ -1,0 +1,10 @@
+# Versions are intentionally unpinned here: after your first successful run, `pip freeze` is saved to
+# results/environment_freeze.txt -- copy THOSE versions into Table I of the paper.
+pyyaml
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+matplotlib
+google-genai
