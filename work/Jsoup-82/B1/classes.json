@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.jsoup.helper.DataUtilTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 15
+}

@@ -1,0 +1,9 @@
+{
+  "classes": [
+    "org.apache.commons.codec.language.DaitchMokotoffSoundexTest",
+    "org.apache.commons.codec.language.RefinedSoundexTest",
+    "org.apache.commons.codec.language.SoundexTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 51
+}

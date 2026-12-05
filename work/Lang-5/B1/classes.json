@@ -1,7 +1,0 @@
-{
-  "classes": [
-    "org.apache.commons.lang3.LocaleUtilsTest"
-  ],
-  "removed_trigger_methods": 1,
-  "n_tests": 12
-}

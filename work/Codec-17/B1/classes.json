@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.apache.commons.codec.binary.StringUtilsTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 17
+}

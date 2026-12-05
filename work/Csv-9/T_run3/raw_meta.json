@@ -1,0 +1,29 @@
+{
+  "unit": "Csv-9",
+  "run": 3,
+  "cls": "CSVRecordLLMTest",
+  "fqcn": "org.apache.commons.csv.CSVRecordLLMTest",
+  "file": "/app/work/Csv-9/T_run3/raw/org/apache/commons/csv/CSVRecordLLMTest.java",
+  "t_gen": 33.9614052772522,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 3074,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 2052,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2052
+      }
+    ],
+    "thoughts_token_count": 1198,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 6324,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 31
+}

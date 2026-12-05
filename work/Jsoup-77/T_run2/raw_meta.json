@@ -1,0 +1,29 @@
+{
+  "unit": "Jsoup-77",
+  "run": 2,
+  "cls": "XmlTreeBuilderLLMTest",
+  "fqcn": "org.jsoup.parser.XmlTreeBuilderLLMTest",
+  "file": "/app/work/Jsoup-77/T_run2/raw/org/jsoup/parser/XmlTreeBuilderLLMTest.java",
+  "t_gen": 76.29256558418274,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 2659,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1535,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1535
+      }
+    ],
+    "thoughts_token_count": 3154,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 7348,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 17
+}

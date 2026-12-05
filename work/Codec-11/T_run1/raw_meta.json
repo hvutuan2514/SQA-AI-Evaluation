@@ -1,0 +1,29 @@
+{
+  "unit": "Codec-11",
+  "run": 1,
+  "cls": "QuotedPrintableCodecLLMTest",
+  "fqcn": "org.apache.commons.codec.net.QuotedPrintableCodecLLMTest",
+  "file": "/app/work/Codec-11/T_run1/raw/org/apache/commons/codec/net/QuotedPrintableCodecLLMTest.java",
+  "t_gen": 66.62348580360413,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 3308,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4717,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4717
+      }
+    ],
+    "thoughts_token_count": 1496,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 9521,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 25
+}

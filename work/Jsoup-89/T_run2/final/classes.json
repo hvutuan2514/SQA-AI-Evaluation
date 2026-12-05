@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.jsoup.nodes.AttributeLLMTest"
+  ],
+  "n_tests": 33,
+  "n_total": 33,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 33
+}

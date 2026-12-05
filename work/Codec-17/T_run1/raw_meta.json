@@ -1,0 +1,29 @@
+{
+  "unit": "Codec-17",
+  "run": 1,
+  "cls": "StringUtilsLLMTest",
+  "fqcn": "org.apache.commons.codec.binary.StringUtilsLLMTest",
+  "file": "/app/work/Codec-17/T_run1/raw/org/apache/commons/codec/binary/StringUtilsLLMTest.java",
+  "t_gen": 30.08122682571411,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 3025,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 5387,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 5387
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 8412,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 39
+}

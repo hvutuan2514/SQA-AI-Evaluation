@@ -1,7 +1,0 @@
-{
-  "classes": [
-    "org.apache.commons.lang3.RandomStringUtilsTest"
-  ],
-  "removed_trigger_methods": 2,
-  "n_tests": 8
-}

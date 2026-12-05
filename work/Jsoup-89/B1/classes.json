@@ -1,0 +1,9 @@
+{
+  "classes": [
+    "org.jsoup.nodes.AttributeTest",
+    "org.jsoup.nodes.AttributesTest",
+    "org.jsoup.parser.AttributeParseTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 21
+}

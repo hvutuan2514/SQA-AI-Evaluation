@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.jsoup.parser.XmlTreeBuilderLLMTest"
+  ],
+  "n_tests": 12,
+  "n_total": 17,
+  "dropped_compile": 4,
+  "compiled_ok": true,
+  "n_removed_failing": 1,
+  "n_kept": 12
+}

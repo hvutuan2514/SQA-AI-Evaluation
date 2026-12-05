@@ -1,0 +1,29 @@
+{
+  "unit": "Jsoup-93",
+  "run": 2,
+  "cls": "FormElementLLMTest",
+  "fqcn": "org.jsoup.nodes.FormElementLLMTest",
+  "file": "/app/work/Jsoup-93/T_run2/raw/org/jsoup/nodes/FormElementLLMTest.java",
+  "t_gen": 37.53234124183655,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 2883,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 1292,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 1292
+      }
+    ],
+    "thoughts_token_count": 1805,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 5980,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 16
+}

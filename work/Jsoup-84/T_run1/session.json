@@ -1,0 +1,16 @@
+{
+  "start": 1796511164.3527625,
+  "file": "/app/work/Jsoup-84/T_run1/final/src/org/jsoup/helper/W3CDomLLMTest.java",
+  "t_repair": 20.588240146636963,
+  "elapsed_raw": 20.588240146636963,
+  "over_limit": false,
+  "classes": [
+    "org.jsoup.helper.W3CDomLLMTest"
+  ],
+  "n_tests": 13,
+  "n_total": 13,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 13
+}

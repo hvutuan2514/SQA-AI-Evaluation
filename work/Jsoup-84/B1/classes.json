@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.jsoup.helper.W3CDomTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 5
+}

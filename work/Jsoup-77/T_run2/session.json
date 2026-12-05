@@ -1,0 +1,16 @@
+{
+  "start": 1796512485.4069836,
+  "file": "/app/work/Jsoup-77/T_run2/final/src/org/jsoup/parser/XmlTreeBuilderLLMTest.java",
+  "t_repair": 600,
+  "elapsed_raw": 1794.440561056137,
+  "over_limit": true,
+  "classes": [
+    "org.jsoup.parser.XmlTreeBuilderLLMTest"
+  ],
+  "n_tests": 12,
+  "n_total": 17,
+  "dropped_compile": 4,
+  "compiled_ok": true,
+  "n_removed_failing": 1,
+  "n_kept": 12
+}

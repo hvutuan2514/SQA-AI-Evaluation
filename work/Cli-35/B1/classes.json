@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.apache.commons.cli.OptionsTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 10
+}

@@ -1,0 +1,16 @@
+{
+  "start": 1796511363.8187761,
+  "file": "/app/work/Jsoup-89/T_run1/final/src/org/jsoup/nodes/AttributeLLMTest.java",
+  "t_repair": 346.72842383384705,
+  "elapsed_raw": 346.72842383384705,
+  "over_limit": false,
+  "classes": [
+    "org.jsoup.nodes.AttributeLLMTest"
+  ],
+  "n_tests": 32,
+  "n_total": 32,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 32
+}

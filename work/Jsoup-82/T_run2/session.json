@@ -1,0 +1,16 @@
+{
+  "start": 1796508967.9034128,
+  "file": "/app/work/Jsoup-82/T_run2/final/src/org/jsoup/helper/DataUtilLLMTest.java",
+  "t_repair": 92.2921142578125,
+  "elapsed_raw": 92.2921142578125,
+  "over_limit": false,
+  "classes": [
+    "org.jsoup.helper.DataUtilLLMTest"
+  ],
+  "n_tests": 19,
+  "n_total": 19,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 19
+}

@@ -1,7 +1,0 @@
-{
-  "classes": [
-    "org.apache.commons.lang3.text.translate.NumericEntityUnescaperTest"
-  ],
-  "removed_trigger_methods": 2,
-  "n_tests": 1
-}

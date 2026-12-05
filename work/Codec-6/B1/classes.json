@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.apache.commons.codec.binary.Base64InputStreamTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 9
+}

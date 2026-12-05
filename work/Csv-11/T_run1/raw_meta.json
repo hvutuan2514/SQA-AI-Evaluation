@@ -1,0 +1,29 @@
+{
+  "unit": "Csv-11",
+  "run": 1,
+  "cls": "CSVParserLLMTest",
+  "fqcn": "org.apache.commons.csv.CSVParserLLMTest",
+  "file": "/app/work/Csv-11/T_run1/raw/org/apache/commons/csv/CSVParserLLMTest.java",
+  "t_gen": 25.4304780960083,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 4335,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 4826,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 4826
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 9161,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 33
+}

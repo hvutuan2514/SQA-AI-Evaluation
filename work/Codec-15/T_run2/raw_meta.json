@@ -1,0 +1,34 @@
+{
+  "unit": "Codec-15",
+  "run": 2,
+  "cls": "SoundexLLMTest",
+  "fqcn": "org.apache.commons.codec.language.SoundexLLMTest",
+  "file": "/app/work/Codec-15/T_run2/raw/org/apache/commons/codec/language/SoundexLLMTest.java",
+  "t_gen": 48.064743518829346,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 859
+      }
+    ],
+    "cached_content_token_count": 859,
+    "candidates_token_count": 2322,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 2892,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2892
+      }
+    ],
+    "thoughts_token_count": 2882,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 8096,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 19
+}

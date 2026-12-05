@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.jsoup.helper.W3CDomLLMTest"
+  ],
+  "n_tests": 14,
+  "n_total": 14,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 14
+}

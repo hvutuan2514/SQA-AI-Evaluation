@@ -1,0 +1,29 @@
+{
+  "unit": "Cli-35",
+  "run": 1,
+  "cls": "OptionsLLMTest",
+  "fqcn": "org.apache.commons.cli.OptionsLLMTest",
+  "file": "/app/work/Cli-35/T_run1/raw/org/apache/commons/cli/OptionsLLMTest.java",
+  "t_gen": 38.70654916763306,
+  "finish_reason": "FinishReason.STOP",
+  "usage": {
+    "cache_tokens_details": null,
+    "cached_content_token_count": null,
+    "candidates_token_count": 2772,
+    "candidates_tokens_details": null,
+    "prompt_token_count": 2824,
+    "prompt_tokens_details": [
+      {
+        "modality": "TEXT",
+        "token_count": 2824
+      }
+    ],
+    "thoughts_token_count": null,
+    "tool_use_prompt_token_count": null,
+    "tool_use_prompt_tokens_details": null,
+    "total_token_count": 5596,
+    "traffic_type": null
+  },
+  "possibly_truncated": false,
+  "n_generated": 19
+}

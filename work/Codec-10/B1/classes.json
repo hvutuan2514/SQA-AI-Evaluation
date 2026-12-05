@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.apache.commons.codec.language.CaverphoneTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 12
+}

@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.apache.commons.codec.net.QuotedPrintableCodecTest"
+  ],
+  "removed_trigger_methods": 5,
+  "n_tests": 16
+}

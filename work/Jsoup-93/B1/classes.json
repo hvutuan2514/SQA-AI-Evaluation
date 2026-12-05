@@ -1,0 +1,7 @@
+{
+  "classes": [
+    "org.jsoup.nodes.FormElementTest"
+  ],
+  "removed_trigger_methods": 1,
+  "n_tests": 10
+}

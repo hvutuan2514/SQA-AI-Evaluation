@@ -14,11 +14,36 @@ JUnit run, prune), `SuiteRunner.java`, `analyze.py` and `kappa.py` (on synthetic
 calls. Expect a debugging round on your first `select_units` / `measure` run — start with ONE unit.
 
 ## Setup
+Build the image once from the repository root on each computer (~20–40 min; Defects4J
+`init.sh` downloads project repos). Docker containers are local to their Docker host:
+each group member on a different computer needs to start their own container. The bind
+mount makes files under `/app/work` persist in that computer's repository `work/` folder.
+
+**Linux/macOS (from a terminal at the repository root):**
 ```bash
-docker build -t sqa-ai-evaluation .      # ~20-40 min (Defects4J init.sh downloads project repos)
+docker build -t sqa-ai-evaluation .
 export GEMINI_API_KEY=...                # never commit it
 docker run -it --rm -e GEMINI_API_KEY -v "$PWD":/app sqa-ai-evaluation
 ```
+
+**Windows PowerShell (from the repository root):**
+```powershell
+docker build -t sqa-ai-evaluation .
+$env:GEMINI_API_KEY = "..."              # never commit it
+docker run -it --rm -e GEMINI_API_KEY --mount "type=bind,source=$((Get-Location).Path),target=/app" sqa-ai-evaluation
+```
+
+The `docker run` command opens a shell in the new container. To reconnect from another
+terminal on the same computer, list its running containers and execute a shell in the
+desired one:
+```bash
+docker ps
+docker exec -it <container-id> bash
+cd /app
+```
+`docker ps` and `docker exec` only show and access containers on the current Docker host.
+Share or sync the resulting `work/` files with the rest of the group as needed.
+
 Verify the pinned versions in the Dockerfile `ARG`s and `config.yaml` (`llm.model`) exist before building.
 
 ## Workflow (matches paper Sec. III-C)
