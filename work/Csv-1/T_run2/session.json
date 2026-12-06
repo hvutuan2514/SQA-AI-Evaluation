@@ -1,0 +1,16 @@
+{
+  "start": 1796572524.7644646,
+  "file": "/app/work/Csv-1/T_run2/final/src/org/apache/commons/csv/ExtendedBufferedReaderLLMTest.java",
+  "t_repair": 583.7018258571625,
+  "elapsed_raw": 583.7018258571625,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.csv.ExtendedBufferedReaderLLMTest"
+  ],
+  "n_tests": 0,
+  "n_total": 21,
+  "dropped_compile": 21,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 0
+}

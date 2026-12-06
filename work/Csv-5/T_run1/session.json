@@ -1,0 +1,16 @@
+{
+  "start": 1796524307.4521444,
+  "file": "/app/work/Csv-5/T_run1/final/src/org/apache/commons/csv/CSVPrinterLLMTest.java",
+  "t_repair": 600,
+  "elapsed_raw": 908.685031414032,
+  "over_limit": true,
+  "classes": [
+    "org.apache.commons.csv.CSVPrinterLLMTest"
+  ],
+  "n_tests": 0,
+  "n_total": 23,
+  "dropped_compile": 23,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 0
+}

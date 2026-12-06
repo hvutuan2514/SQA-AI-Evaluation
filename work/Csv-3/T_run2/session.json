@@ -1,0 +1,16 @@
+{
+  "start": 1796576190.1412957,
+  "file": "/app/work/Csv-3/T_run2/final/src/org/apache/commons/csv/LexerLLMTest.java",
+  "t_repair": 243.8510239124298,
+  "elapsed_raw": 243.8510239124298,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.csv.LexerLLMTest"
+  ],
+  "n_tests": 0,
+  "n_total": 13,
+  "dropped_compile": 0,
+  "compiled_ok": false,
+  "n_removed_failing": 0,
+  "n_kept": 0
+}

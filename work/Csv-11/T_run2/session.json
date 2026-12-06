@@ -1,0 +1,16 @@
+{
+  "start": 1796541683.0754588,
+  "file": "/app/work/Csv-11/T_run2/final/src/org/apache/commons/csv/CSVParserLLMTest.java",
+  "t_repair": 396.1557848453522,
+  "elapsed_raw": 396.1557848453522,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.csv.CSVParserLLMTest"
+  ],
+  "n_tests": 0,
+  "n_total": 32,
+  "dropped_compile": 32,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 0
+}

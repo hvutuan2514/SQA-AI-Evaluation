@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.apache.commons.csv.ExtendedBufferedReaderLLMTest"
+  ],
+  "n_tests": 0,
+  "n_total": 21,
+  "dropped_compile": 21,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 0
+}

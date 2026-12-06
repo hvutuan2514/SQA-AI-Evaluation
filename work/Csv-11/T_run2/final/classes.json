@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.apache.commons.csv.CSVParserLLMTest"
+  ],
+  "n_tests": 0,
+  "n_total": 32,
+  "dropped_compile": 32,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 0
+}
