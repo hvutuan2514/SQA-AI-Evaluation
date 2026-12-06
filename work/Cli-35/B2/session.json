@@ -1,0 +1,17 @@
+{
+  "start": 1796592379.682689,
+  "file": "/app/work/Cli-35/B2/final/src/org/apache/commons/cli/OptionsB2Test.java",
+  "budget": 554.2528209686279,
+  "fqcn": "org.apache.commons.cli.OptionsB2Test",
+  "t_b2": 339.86218547821045,
+  "overrun_s": 0,
+  "classes": [
+    "org.apache.commons.cli.OptionsB2Test"
+  ],
+  "n_tests": 3,
+  "n_total": 3,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 3
+}

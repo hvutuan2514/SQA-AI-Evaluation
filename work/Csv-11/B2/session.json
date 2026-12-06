@@ -1,0 +1,17 @@
+{
+  "start": 1796590130.0867138,
+  "file": "/app/work/Csv-11/B2/final/src/org/apache/commons/csv/CSVParserB2Test.java",
+  "budget": 455.29505825042725,
+  "fqcn": "org.apache.commons.csv.CSVParserB2Test",
+  "t_b2": 789.2441236972809,
+  "overrun_s": 333.94906544685364,
+  "classes": [
+    "org.apache.commons.csv.CSVParserB2Test"
+  ],
+  "n_tests": 3,
+  "n_total": 3,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 3
+}

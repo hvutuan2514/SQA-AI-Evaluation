@@ -1,0 +1,17 @@
+{
+  "start": 1796591434.1251945,
+  "file": "/app/work/Csv-3/B2/final/src/org/apache/commons/csv/LexerB2Test.java",
+  "budget": 431.27818489074707,
+  "fqcn": "org.apache.commons.csv.LexerB2Test",
+  "t_b2": 921.5115623474121,
+  "overrun_s": 490.23337745666504,
+  "classes": [
+    "org.apache.commons.csv.LexerB2Test"
+  ],
+  "n_tests": 2,
+  "n_total": 2,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 2
+}

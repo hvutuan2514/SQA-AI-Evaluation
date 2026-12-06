@@ -1,0 +1,17 @@
+{
+  "start": 1796591027.0391197,
+  "file": "/app/work/Csv-1/B2/final/src/org/apache/commons/csv/ExtendedBufferedReaderB2Test.java",
+  "budget": 636.7147716283798,
+  "fqcn": "org.apache.commons.csv.ExtendedBufferedReaderB2Test",
+  "t_b2": 383.73995065689087,
+  "overrun_s": 0,
+  "classes": [
+    "org.apache.commons.csv.ExtendedBufferedReaderB2Test"
+  ],
+  "n_tests": 2,
+  "n_total": 2,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 2
+}

@@ -1,0 +1,17 @@
+{
+  "start": 1796589300.9807498,
+  "file": "/app/work/Csv-9/B2/final/src/org/apache/commons/csv/CSVRecordB2Test.java",
+  "budget": 472.3213783502579,
+  "fqcn": "org.apache.commons.csv.CSVRecordB2Test",
+  "t_b2": 787.9834969043732,
+  "overrun_s": 315.6621185541153,
+  "classes": [
+    "org.apache.commons.csv.CSVRecordB2Test"
+  ],
+  "n_tests": 3,
+  "n_total": 3,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 3
+}

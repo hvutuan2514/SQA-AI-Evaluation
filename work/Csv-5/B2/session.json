@@ -1,0 +1,17 @@
+{
+  "start": 1796587735.3973684,
+  "file": "/app/work/Csv-5/B2/final/src/org/apache/commons/csv/CSVPrinterB2Test.java",
+  "budget": 441.382967710495,
+  "fqcn": "org.apache.commons.csv.CSVPrinterB2Test",
+  "t_b2": 1503.5334186553955,
+  "overrun_s": 1062.1504509449005,
+  "classes": [
+    "org.apache.commons.csv.CSVPrinterB2Test"
+  ],
+  "n_tests": 3,
+  "n_total": 3,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 3
+}

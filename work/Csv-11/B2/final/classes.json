@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.apache.commons.csv.CSVParserB2Test"
+  ],
+  "n_tests": 3,
+  "n_total": 3,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 3
+}

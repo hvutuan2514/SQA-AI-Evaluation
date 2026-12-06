@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.apache.commons.csv.LexerB2Test"
+  ],
+  "n_tests": 2,
+  "n_total": 2,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 2
+}
