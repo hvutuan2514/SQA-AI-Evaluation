@@ -2,10 +2,10 @@
   "classes": [
     "org.apache.commons.codec.language.CaverphoneLLMTest"
   ],
-  "n_tests": 0,
+  "n_tests": 8,
   "n_total": 10,
-  "dropped_compile": 0,
-  "compiled_ok": false,
-  "n_removed_failing": 0,
-  "n_kept": 0
+  "dropped_compile": 1,
+  "compiled_ok": true,
+  "n_removed_failing": 1,
+  "n_kept": 8
 }

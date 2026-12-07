@@ -2,10 +2,10 @@
   "classes": [
     "org.apache.commons.codec.binary.StringUtilsLLMTest"
   ],
-  "n_tests": 0,
+  "n_tests": 38,
   "n_total": 39,
   "dropped_compile": 0,
-  "compiled_ok": false,
-  "n_removed_failing": 0,
-  "n_kept": 0
+  "compiled_ok": true,
+  "n_removed_failing": 1,
+  "n_kept": 38
 }

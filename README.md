@@ -53,7 +53,7 @@ The current fixed sample contains 16 units: `Cli-35`, `Codec-6`, `Codec-10`, `Co
 |---|------|---------|-----|
 | 1 | Confirm the 16 selected units | `data/units.json` | setup |
 | 2 | Pilot ONE unit end-to-end first | `python -m src.gen_llm_tests --unit Csv-5` | auto |
-| 3 | Generate T suites (k=3/unit) | `python -m src.gen_llm_tests` | auto (API key) |
+| 3 | Generate T suites (k=2/unit) | `python -m src.gen_llm_tests` | auto (API key) |
 | 4 | Raw validity (TVR) | `python -m src.session validate-raw <unit> <k>` | auto |
 | 5 | Manual repair, 10-min clock | `repair-start` → edit → `repair-finish` (`python -m src.session ...`) | **human** |
 | 6 | B2 tests (budget = mean T time) | `b2-start <unit>` → write tests → `b2-finish <unit>` | **human**, fixed source only |

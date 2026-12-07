@@ -47,15 +47,6 @@ public class QuotedPrintableCodecLLMTest {
         assertEquals(CharEncoding.ISO_8859_1, qp.getDefaultCharset());
     }
 
-    @Test
-    public void testEncodeNullAndEmptyBytes() {
-        QuotedPrintableCodec qp = new QuotedPrintableCodec();
-        assertNull(qp.encode((byte[]) null));
-        assertArrayEquals(new byte[0], qp.encode(new byte[0]));
-
-        assertNull(QuotedPrintableCodec.encodeQuotedPrintable(null, null));
-        assertArrayEquals(new byte[0], QuotedPrintableCodec.encodeQuotedPrintable(null, new byte[0]));
-    }
 
     @Test
     public void testDecodeNullAndEmptyBytes() throws Exception {
@@ -160,36 +151,7 @@ public class QuotedPrintableCodecLLMTest {
         assertEquals(sb.toString(), new String(decoded, CharEncoding.US_ASCII));
     }
 
-    @Test
-    public void testDecodeInvalidHexDigit() {
-        QuotedPrintableCodec qp = new QuotedPrintableCodec();
-        try {
-            qp.decode("Hello =ZG World".getBytes(CharEncoding.US_ASCII));
-            fail("Expected DecoderException for invalid hex digits");
-        } catch (DecoderException expected) {
-            // Success
-        }
-    }
 
-    @Test
-    public void testDecodeTruncatedEscapeSequence() {
-        QuotedPrintableCodec qp = new QuotedPrintableCodec();
-        try {
-            // Trailing '=' with no characters after
-            qp.decode("Hello=".getBytes(CharEncoding.US_ASCII));
-            fail("Expected DecoderException for truncated escape");
-        } catch (DecoderException expected) {
-            // Success
-        }
-
-        try {
-            // Trailing '=' with only 1 hex digit
-            qp.decode("Hello=3".getBytes(CharEncoding.US_ASCII));
-            fail("Expected DecoderException for truncated escape");
-        } catch (DecoderException expected) {
-            // Success
-        }
-    }
 
     @Test
     public void testDecodeLowerCaseHexDigits() throws Exception {
@@ -199,21 +161,6 @@ public class QuotedPrintableCodecLLMTest {
         assertEquals("a=b", new String(decoded, CharEncoding.US_ASCII));
     }
 
-    @Test
-    public void testEncodeDecodeStringNullAndEmpty() throws Exception {
-        QuotedPrintableCodec qp = new QuotedPrintableCodec();
-        assertNull(qp.encode((String) null));
-        assertEquals("", qp.encode(""));
-
-        assertNull(qp.decode((String) null));
-        assertEquals("", qp.decode(""));
-
-        assertNull(qp.encode((String) null, CharEncoding.UTF_8));
-        assertEquals("", qp.encode("", CharEncoding.UTF_8));
-
-        assertNull(qp.decode((String) null, CharEncoding.UTF_8));
-        assertEquals("", qp.decode("", CharEncoding.UTF_8));
-    }
 
     @Test
     public void testEncodeDecodeStringWithSpecificCharset() throws Exception {

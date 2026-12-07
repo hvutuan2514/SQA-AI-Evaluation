@@ -1,0 +1,17 @@
+{
+  "start": 1796673161.6951232,
+  "file": "/app/work/Jsoup-82/B2/final/src/org/jsoup/helper/DataUtilB2Test.java",
+  "budget": 165.01576936244965,
+  "fqcn": "org.jsoup.helper.DataUtilB2Test",
+  "t_b2": 452.14831709861755,
+  "overrun_s": 287.1325477361679,
+  "classes": [
+    "org.jsoup.helper.DataUtilB2Test"
+  ],
+  "n_tests": 2,
+  "n_total": 2,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 2
+}

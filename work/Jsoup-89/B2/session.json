@@ -1,0 +1,17 @@
+{
+  "start": 1796673930.8454435,
+  "file": "/app/work/Jsoup-89/B2/final/src/org/jsoup/nodes/AttributeB2Test.java",
+  "budget": 486.554927110672,
+  "fqcn": "org.jsoup.nodes.AttributeB2Test",
+  "t_b2": 173.09336709976196,
+  "overrun_s": 0,
+  "classes": [
+    "org.jsoup.nodes.AttributeB2Test"
+  ],
+  "n_tests": 2,
+  "n_total": 2,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 2
+}

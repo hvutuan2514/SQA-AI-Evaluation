@@ -1,0 +1,16 @@
+{
+  "start": 1796607870.9761887,
+  "file": "/app/work/Csv-9/T_run3/final/src/org/apache/commons/csv/CSVRecordLLMTest.java",
+  "t_repair": 5.20298171043396,
+  "elapsed_raw": 5.20298171043396,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.csv.CSVRecordLLMTest"
+  ],
+  "n_tests": 31,
+  "n_total": 31,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 31
+}

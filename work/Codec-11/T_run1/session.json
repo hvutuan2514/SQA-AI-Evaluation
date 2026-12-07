@@ -1,0 +1,16 @@
+{
+  "start": 1796608000.1021094,
+  "file": "/app/work/Codec-11/T_run1/final/src/org/apache/commons/codec/net/QuotedPrintableCodecLLMTest.java",
+  "t_repair": 149.54908347129822,
+  "elapsed_raw": 149.54908347129822,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.codec.net.QuotedPrintableCodecLLMTest"
+  ],
+  "n_tests": 24,
+  "n_total": 25,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 1,
+  "n_kept": 24
+}

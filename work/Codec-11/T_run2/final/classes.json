@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.apache.commons.codec.net.QuotedPrintableCodecLLMTest"
+  ],
+  "n_tests": 20,
+  "n_total": 24,
+  "dropped_compile": 2,
+  "compiled_ok": true,
+  "n_removed_failing": 2,
+  "n_kept": 20
+}

@@ -1,0 +1,16 @@
+{
+  "start": 1796672637.9249415,
+  "file": "/app/work/Codec-10/T_run1/final/src/org/apache/commons/codec/language/CaverphoneLLMTest.java",
+  "t_repair": 207.95903849601746,
+  "elapsed_raw": 207.95903849601746,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.codec.language.CaverphoneLLMTest"
+  ],
+  "n_tests": 8,
+  "n_total": 10,
+  "dropped_compile": 1,
+  "compiled_ok": true,
+  "n_removed_failing": 1,
+  "n_kept": 8
+}

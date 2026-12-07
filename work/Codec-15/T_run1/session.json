@@ -1,0 +1,16 @@
+{
+  "start": 1796672219.0436492,
+  "file": "/app/work/Codec-15/T_run1/final/src/org/apache/commons/codec/language/SoundexLLMTest.java",
+  "t_repair": 113.87624073028564,
+  "elapsed_raw": 113.87624073028564,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.codec.language.SoundexLLMTest"
+  ],
+  "n_tests": 19,
+  "n_total": 19,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 19
+}

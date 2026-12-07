@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "org.apache.commons.csv.CSVRecordLLMTest"
+  ],
+  "n_tests": 31,
+  "n_total": 31,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 31
+}
