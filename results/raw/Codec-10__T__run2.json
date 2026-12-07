@@ -1,0 +1,29 @@
+{
+  "unit": "Codec-10",
+  "project": "Codec",
+  "condition": "T",
+  "run": 2,
+  "n_tests_run": 11,
+  "n_pass_fixed": 11,
+  "cov_line": 1.0,
+  "cov_branch": 1.0,
+  "bug_revealing_tests": [
+    "org.apache.commons.codec.language.CaverphoneLLMTest#testCaverphoneSpecificRules"
+  ],
+  "bug_detected": 1,
+  "buggy_timeout": false,
+  "linkage_failures_buggy": 0,
+  "mutation_score": 0.875,
+  "n_mutants": 8,
+  "n_killed": 7,
+  "mutant_status": {
+    "org.apache.commons.codec.language.Caverphone|caverphone|(Ljava/lang/String;)Ljava/lang/String;|54|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "SURVIVED",
+    "org.apache.commons.codec.language.Caverphone|caverphone|(Ljava/lang/String;)Ljava/lang/String;|55|org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator||": "KILLED",
+    "org.apache.commons.codec.language.Caverphone|caverphone|(Ljava/lang/String;)Ljava/lang/String;|141|org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator||": "KILLED",
+    "org.apache.commons.codec.language.Caverphone|encode|(Ljava/lang/Object;)Ljava/lang/Object;|157|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.apache.commons.codec.language.Caverphone|encode|(Ljava/lang/Object;)Ljava/lang/Object;|160|org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator||": "KILLED",
+    "org.apache.commons.codec.language.Caverphone|encode|(Ljava/lang/String;)Ljava/lang/String;|170|org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator||": "KILLED",
+    "org.apache.commons.codec.language.Caverphone|isCaverphoneEqual|(Ljava/lang/String;Ljava/lang/String;)Z|182|org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator||": "KILLED",
+    "org.apache.commons.codec.language.Caverphone|isCaverphoneEqual|(Ljava/lang/String;Ljava/lang/String;)Z|182|org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator||": "KILLED"
+  }
+}

@@ -23,7 +23,7 @@ def main():
                              budget=s["budget"]))
         runs = []
         for i in range(1, k + 1):
-            r, m = read_json(RAW / f"{uid}__T__run{i}.json"), read_json(WORK / uid / "T_run%d" % i / "raw_meta.json")
+            r, m = read_json(RAW / f"{uid}__T__run{i}.json"), read_json(WORK / uid / f"T_run{i}" / "raw_meta.json")
             s, v = read_json(WORK / uid / f"T_run{i}" / "session.json"), read_json(WORK / uid / f"T_run{i}" / "raw_validity.json")
             if r and m and s and v:
                 runs.append(dict(r=r, t_gen=m["t_gen"], t_rep=s["t_repair"], tvr=v["tvr"], trunc=m["possibly_truncated"]))

@@ -1,4 +1,18 @@
-% PLACEHOLDER - overwritten by src/analyze.py
-\begin{table}[t]\centering\caption{Median quality metrics by condition. \textbf{[TBD: run analyze.py]}}\label{tab:desc}\begin{tabular}{lcccc}\hline Condition & Line cov. & Branch cov. & Mut. score & Bugs found\\\hline B1 & -- & -- & -- & n/a\\ B2 & -- & -- & -- & --\\ T & -- & -- & -- & --\\\hline\end{tabular}\end{table}
+% AUTO-GENERATED
+\begin{table}[t]\centering\caption{Median quality metrics by condition (n=16 units).}\label{tab:desc}
+\begin{tabular}{lcccc}\hline Condition & Line cov. & Branch cov. & Mut. score & Bugs found\\\hline
+B1 (existing) & 86.5\% & 81.9\% & 63.4\% & n/a\\
+B2 (group, equal time) & 36.9\% & 24.9\% & 12.4\% & 1/16\\
+T (LLM + repair) & 64.1\% & 58.4\% & 52.3\% & 6/16\\
+\hline\end{tabular}\end{table}
 
-\begin{table}[t]\centering\caption{Paired tests (Holm-corrected). \textbf{[TBD]}}\label{tab:stats}\begin{tabular}{ll}\hline Metric & Contrast\\\hline -- & --\\\hline\end{tabular}\end{table}
+\begin{table}[t]\centering\caption{Paired tests (Holm-corrected). Diff = median paired difference in percentage points; rbc = rank-biserial effect size.}\label{tab:stats}
+\begin{tabular}{llcccc}\hline Metric & Contrast & Median diff [95\% CI] & rbc & $p_{raw}$ & $p_{Holm}$\\\hline
+cov line & T - B1 & -23.7 [-81.6, +5.5] & -0.62 & 0.041 & 0.193\\
+cov line & T - B2 & +5.6 [-27.0, +46.0] & +0.22 & 0.464 & 0.464\\
+cov line & B2 - B1 & -52.3 [-56.4, -35.0] & -1.00 & 0.000 & 0.000\\
+mutation score & T - B1 & -13.3 [-48.4, +14.9] & -0.38 & 0.193 & 0.386\\
+mutation score & T - B2 & +26.6 [-6.5, +65.7] & +0.59 & 0.039 & 0.193\\
+mutation score & B2 - B1 & -46.5 [-51.9, -40.2] & -1.00 & 0.000 & 0.000\\
+bug detection & T vs B2 & T-only 5, B2-only 0 & -- & 0.062 & 0.193\\
+\hline\end{tabular}\end{table}

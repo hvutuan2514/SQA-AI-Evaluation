@@ -1,0 +1,40 @@
+{
+  "unit": "Jsoup-93",
+  "project": "Jsoup",
+  "condition": "T",
+  "run": 2,
+  "n_tests_run": 16,
+  "n_pass_fixed": 16,
+  "cov_line": 1.0,
+  "cov_branch": 1.0,
+  "bug_revealing_tests": [
+    "org.jsoup.nodes.FormElementLLMTest#testFormDataFiltersButtonType"
+  ],
+  "bug_detected": 1,
+  "buggy_timeout": false,
+  "linkage_failures_buggy": 0,
+  "mutation_score": 0.8947368421052632,
+  "n_mutants": 19,
+  "n_killed": 17,
+  "mutant_status": {
+    "org.jsoup.nodes.FormElement|addElement|(Lorg/jsoup/nodes/Element;)Lorg/jsoup/nodes/FormElement;|46|org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator||": "KILLED",
+    "org.jsoup.nodes.FormElement|elements|()Lorg/jsoup/select/Elements;|36|org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|106|org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|83|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|84|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|86|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|89|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|91|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|98|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|100|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|103|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|105|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|106|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|formData|()Ljava/util/List;|113|org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator||": "KILLED",
+    "org.jsoup.nodes.FormElement|removeChild|(Lorg/jsoup/nodes/Node;)V|51|org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator||": "SURVIVED",
+    "org.jsoup.nodes.FormElement|submit|()Lorg/jsoup/Connection;|63|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|submit|()Lorg/jsoup/Connection;|65|org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE||": "KILLED",
+    "org.jsoup.nodes.FormElement|submit|()Lorg/jsoup/Connection;|64|org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator||": "SURVIVED",
+    "org.jsoup.nodes.FormElement|submit|()Lorg/jsoup/Connection;|68|org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator||": "KILLED"
+  }
+}
