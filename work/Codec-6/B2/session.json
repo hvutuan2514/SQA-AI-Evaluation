@@ -1,0 +1,17 @@
+{
+  "start": 1796676047.9641156,
+  "file": "/app/work/Codec-6/B2/final/src/org/apache/commons/codec/binary/Base64InputStreamB2Test.java",
+  "budget": 332.48359870910645,
+  "fqcn": "org.apache.commons.codec.binary.Base64InputStreamB2Test",
+  "t_b2": 483.23691487312317,
+  "overrun_s": 150.75331616401672,
+  "classes": [
+    "org.apache.commons.codec.binary.Base64InputStreamB2Test"
+  ],
+  "n_tests": 1,
+  "n_total": 1,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 1
+}

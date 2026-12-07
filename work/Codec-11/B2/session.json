@@ -1,0 +1,17 @@
+{
+  "start": 1796675309.3885274,
+  "file": "/app/work/Codec-11/B2/final/src/org/apache/commons/codec/net/QuotedPrintableCodecB2Test.java",
+  "budget": 469.66046619415283,
+  "fqcn": "org.apache.commons.codec.net.QuotedPrintableCodecB2Test",
+  "t_b2": 504.50096702575684,
+  "overrun_s": 34.840500831604004,
+  "classes": [
+    "org.apache.commons.codec.net.QuotedPrintableCodecB2Test"
+  ],
+  "n_tests": 1,
+  "n_total": 1,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 1
+}

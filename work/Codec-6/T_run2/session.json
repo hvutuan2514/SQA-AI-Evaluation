@@ -1,0 +1,16 @@
+{
+  "start": 1796675836.7805517,
+  "file": "/app/work/Codec-6/T_run2/final/src/org/apache/commons/codec/binary/Base64InputStreamLLMTest.java",
+  "t_repair": 192.92754316329956,
+  "elapsed_raw": 192.92754316329956,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.codec.binary.Base64InputStreamLLMTest"
+  ],
+  "n_tests": 19,
+  "n_total": 19,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 19
+}

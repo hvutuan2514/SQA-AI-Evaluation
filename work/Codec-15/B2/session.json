@@ -1,0 +1,17 @@
+{
+  "start": 1796677248.5295594,
+  "file": "/app/work/Codec-15/B2/final/src/org/apache/commons/codec/language/SoundexB2Test.java",
+  "budget": 208.38077986240387,
+  "fqcn": "org.apache.commons.codec.language.SoundexB2Test",
+  "t_b2": 426.72928500175476,
+  "overrun_s": 218.3485051393509,
+  "classes": [
+    "org.apache.commons.codec.language.SoundexB2Test"
+  ],
+  "n_tests": 1,
+  "n_total": 1,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 1
+}

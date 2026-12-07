@@ -1,0 +1,17 @@
+{
+  "start": 1796678022.1924891,
+  "file": "/app/work/Codec-17/B2/final/src/org/apache/commons/codec/binary/StringUtilsB2Test.java",
+  "budget": 313.45258581638336,
+  "fqcn": "org.apache.commons.codec.binary.StringUtilsB2Test",
+  "t_b2": 616.1666328907013,
+  "overrun_s": 302.71404707431793,
+  "classes": [
+    "org.apache.commons.codec.binary.StringUtilsB2Test"
+  ],
+  "n_tests": 2,
+  "n_total": 2,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 2
+}

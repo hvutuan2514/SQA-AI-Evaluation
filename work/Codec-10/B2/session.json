@@ -1,0 +1,17 @@
+{
+  "start": 1796678681.891468,
+  "file": "/app/work/Codec-10/B2/final/src/org/apache/commons/codec/language/CaverphoneB2Test.java",
+  "budget": 165.49521112442017,
+  "fqcn": "org.apache.commons.codec.language.CaverphoneB2Test",
+  "t_b2": 186.13129234313965,
+  "overrun_s": 20.636081218719482,
+  "classes": [
+    "org.apache.commons.codec.language.CaverphoneB2Test"
+  ],
+  "n_tests": 1,
+  "n_total": 1,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 1
+}

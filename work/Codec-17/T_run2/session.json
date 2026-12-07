@@ -1,0 +1,16 @@
+{
+  "start": 1796677691.4293563,
+  "file": "/app/work/Codec-17/T_run2/final/src/org/apache/commons/codec/binary/StringUtilsLLMTest.java",
+  "t_repair": 316.8390865325928,
+  "elapsed_raw": 316.8390865325928,
+  "over_limit": false,
+  "classes": [
+    "org.apache.commons.codec.binary.StringUtilsLLMTest"
+  ],
+  "n_tests": 40,
+  "n_total": 40,
+  "dropped_compile": 0,
+  "compiled_ok": true,
+  "n_removed_failing": 0,
+  "n_kept": 40
+}
