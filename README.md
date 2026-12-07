@@ -46,10 +46,14 @@ Share or sync the resulting `work/` files with the rest of the group as needed.
 
 Verify the pinned versions in the Dockerfile `ARG`s and `config.yaml` (`llm.model`) exist before building.
 
-## Workflow (matches paper Sec. III-C)
+## Workflow
+The current fixed sample contains 16 units: `Cli-35`, `Codec-11`, `Codec-6`, `Codec-15`,
+`Codec-17`, `Codec-10`, `Csv-5`, `Csv-9`, `Csv-11`, `Csv-1`, `Csv-3`, `Jsoup-82`,
+`Jsoup-84`, `Jsoup-89`, `Jsoup-93`, and `Jsoup-77`.
+
 | # | Step | Command | Who |
 |---|------|---------|-----|
-| 1 | Select 15 units | `python -m src.select_units` | auto |
+| 1 | Confirm the 16 selected units | `data/units.json` | setup |
 | 2 | Pilot ONE unit end-to-end first | `python -m src.gen_llm_tests --unit Csv-5` | auto |
 | 3 | Generate T suites (k=3/unit) | `python -m src.gen_llm_tests` | auto (API key) |
 | 4 | Raw validity (TVR) | `python -m src.session validate-raw <unit> <k>` | auto |
@@ -79,6 +83,6 @@ Verify the pinned versions in the Dockerfile `ARG`s and `config.yaml` (`llm.mode
 - **Data contamination:** Defects4J is public and probably in the LLM's training data.
 - **Thinking tokens:** Gemini may count reasoning tokens toward `max_output_tokens` (4096) → truncated outputs.
   `any_truncated` flags this; check in the pilot and raise the limit if needed (and update the paper).
-- n = 15 units ⇒ low statistical power; report effect sizes/CIs, not only p-values.
+- n = 16 units ⇒ low statistical power; report effect sizes/CIs, not only p-values.
 - B2 authors are also the paper authors (not blinded); different human skill level than project developers.
 - Human subjects: obtain IRB approval/exemption **before** interviews.

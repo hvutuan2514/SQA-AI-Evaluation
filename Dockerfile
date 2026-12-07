@@ -10,7 +10,7 @@ ARG JUNIT_VERSION=4.13.2
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     openjdk-11-jdk-headless maven git subversion perl cpanminus curl unzip ca-certificates \
-    build-essential python3 python3-pip python3-venv && rm -rf /var/lib/apt/lists/*
+    build-essential python3 python3-pip python3-venv nano && rm -rf /var/lib/apt/lists/*
 
 # --- Defects4J (needs Java 11) ---
 RUN git clone --depth 1 --branch ${D4J_TAG} https://github.com/rjust/defects4j /opt/defects4j \
