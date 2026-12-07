@@ -47,9 +47,7 @@ Share or sync the resulting `work/` files with the rest of the group as needed.
 Verify the pinned versions in the Dockerfile `ARG`s and `config.yaml` (`llm.model`) exist before building.
 
 ## Workflow
-The current fixed sample contains 16 units: `Cli-35`, `Codec-11`, `Codec-6`, `Codec-15`,
-`Codec-17`, `Codec-10`, `Csv-5`, `Csv-9`, `Csv-11`, `Csv-1`, `Csv-3`, `Jsoup-82`,
-`Jsoup-84`, `Jsoup-89`, `Jsoup-93`, and `Jsoup-77`.
+The current fixed sample contains 16 units: `Cli-35`, `Codec-6`, `Codec-10`, `Codec-11`, `Codec-15`, `Codec-17`, `Csv-1`, `Csv-3`, `Csv-5`, `Csv-9`, `Csv-11`, `Jsoup-77`, `Jsoup-82`, `Jsoup-84`, `Jsoup-89`, and `Jsoup-93`.
 
 | # | Step | Command | Who |
 |---|------|---------|-----|
