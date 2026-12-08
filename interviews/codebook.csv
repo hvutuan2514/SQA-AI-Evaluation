@@ -1,7 +1,0 @@
-code,definition,example_indicator
-trust,Statements about when/why the practitioner trusts or distrusts AI testing output,"I never merge generated tests without running them"
-workflow_impact,How AI changed process time effort or tooling,"Saves me the boilerplate but I spend longer reviewing"
-over_reliance,Risk or experience of skipping verification because output looks polished,"Juniors just accept whatever it generates"
-accountability,Who is responsible for AI mistakes; policies,"If it misses a bug that is still on the engineer who shipped it"
-quality_vs_speed,Distinguishes quality gains from speed gains,"Faster yes but not finding more bugs"
-emergent_1,(add emergent themes here as they appear),
